@@ -1,0 +1,36 @@
+.teacher-item {
+  padding: 18px 20px;
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  transition: all 0.25s ease;
+  border: 1px solid #f0f0f0;
+}
+
+.teacher-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1);
+}
+
+.teacher-name {
+  margin: 0 0 10px 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #222;
+}
+
+.teacher-info {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #666;
+}
+
+.teacher-id {
+  color: #4f46e5;
+  font-weight: 500;
+}
+
+.teacher-age {
+  color: #059669;
+  font-weight: 500;
+}
