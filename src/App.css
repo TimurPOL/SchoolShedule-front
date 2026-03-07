@@ -1,42 +1,111 @@
 #root {
-  max-width: 1280px;
+  max-width: 1200px;
   margin: 0 auto;
-  padding: 2rem;
+  padding: 3rem;
   text-align: center;
 }
 
+/* фон страницы */
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+  color: white;
+}
+
+/* логотип */
 .logo {
   height: 6em;
   padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+  transition: all 0.3s ease;
 }
 
+.logo:hover {
+  transform: scale(1.1) rotate(5deg);
+  filter: drop-shadow(0 0 25px rgba(255,255,255,0.4));
+}
+
+.logo.react:hover {
+  filter: drop-shadow(0 0 25px #61dafb);
+}
+
+/* вращение логотипа */
 @keyframes logo-spin {
   from {
     transform: rotate(0deg);
   }
+
   to {
     transform: rotate(360deg);
   }
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
+  .logo.spin {
+    animation: logo-spin infinite 15s linear;
   }
 }
 
+/* карточка */
 .card {
-  padding: 2em;
+  padding: 3em;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+  transition: transform 0.3s;
 }
 
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* текст документации */
 .read-the-docs {
-  color: #888;
+  color: #e0e0e0;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+/* кнопки */
+button {
+  padding: 12px 25px;
+  border-radius: 10px;
+  border: none;
+  background: white;
+  color: #333;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+/* таблица (если есть) */
+table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+  background: white;
+  color: #333;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th {
+  background: #333;
+  color: white;
+  padding: 12px;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+  background: #f5f5f5;
 }

@@ -2,7 +2,7 @@ import { useState } from 'react'
 import reactLogo from './assets/react.svg'
 import viteLogo from '/vite.svg'
 import './App.css'
-import TeacherList from './component/TeacherList'
+import TeacherList from './component/teacher/TeacherList.jsx'
 import {teacherTable} from '../../Backend/DB/TeacherTable.js'
 function App() {
   const [count, setCount] = useState(0)
